@@ -1,0 +1,4 @@
+{
+  "items": "{count, plural, one {# article}}",
+  "hello": "Bonjour {name"
+}

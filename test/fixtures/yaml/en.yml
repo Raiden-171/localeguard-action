@@ -1,0 +1,11 @@
+en:
+  hello: "Hello %{name}"
+  nested:
+    a: Alpha
+    b: 'Beta'  # comment
+  list:
+    - one
+    - two
+  long: |
+    line1
+    line2

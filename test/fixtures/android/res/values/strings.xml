@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- comment -->
+    <string name="app_name">My App</string>
+    <string name="hello">Hello %1$s</string>
+    <string name="bye">Bye</string>
+    <string name="brand" translatable="false">Brand</string>
+    <plurals name="items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+fr:
+  hello: "Bonjour %{nom}"
+  nested:
+    a: Alpha
+  list:
+    - un
+    - deux
+  long: |
+    ligne1
+    ligne2

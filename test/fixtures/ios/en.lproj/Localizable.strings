@@ -1,0 +1,4 @@
+/* Greeting */
+"hello" = "Hello %@";
+"bye" = "Bye"; // trailing
+"url" = "See http://example.com/help";

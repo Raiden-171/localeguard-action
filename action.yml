@@ -1,0 +1,26 @@
+name: "LocaleGuard i18n Check"
+description: "Checks translation files (JSON, ARB, PO, Android XML, iOS .strings, YAML) for missing keys, placeholder mismatches and broken ICU syntax. No network access."
+author: "raiden-171"
+branding:
+  icon: "globe"
+  color: "blue"
+inputs:
+  path:
+    description: "Directory to scan, relative to the repository root."
+    required: false
+    default: "."
+  base-locale:
+    description: "Locale code of the source-of-truth language."
+    required: false
+    default: "en"
+  fail-on:
+    description: "Fail the job on: error, warning or never."
+    required: false
+    default: "error"
+  formats:
+    description: "Comma-separated formats to check (json, arb, po, xml, strings, yaml) or 'all'."
+    required: false
+    default: "all"
+runs:
+  using: "node24"
+  main: "dist/index.js"

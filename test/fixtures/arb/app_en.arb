@@ -1,0 +1,6 @@
+{
+  "@@locale": "en",
+  "hello": "Hello {name}",
+  "@hello": { "description": "greeting", "placeholders": { "name": {} } },
+  "bye": "Goodbye"
+}

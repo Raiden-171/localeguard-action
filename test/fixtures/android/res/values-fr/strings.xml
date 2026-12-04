@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Bonjour %2$s</string>
+    <string name="bye">Au revoir</string>
+    <string name="oops">Extra</string>
+    <plurals name="items">
+        <item quantity="one">%d article</item>
+        <item quantity="other">%d articles</item>
+    </plurals>
+</resources>
