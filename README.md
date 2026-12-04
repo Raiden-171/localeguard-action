@@ -60,7 +60,7 @@ The Action makes no network requests, sends no file contents anywhere and has no
 
 ## Fix issues as you type
 
-Get inline diagnostics and quick-fixes in your editor: [LocaleGuard for VS Code](https://open-vsx.org/extension/raiden-171/localeguard) (Pro: https://hamedgx.gumroad.com/l/hiodbi).
+Get inline diagnostics and quick-fixes in your editor: [LocaleGuard for VS Code](https://marketplace.visualstudio.com/items?itemName=raiden-171.localeguard) (also on [Open VSX](https://open-vsx.org/extension/raiden-171/localeguard) for VSCodium, Cursor and Windsurf) (Pro: https://hamedgx.gumroad.com/l/hiodbi).
 
 ## Licence
 
