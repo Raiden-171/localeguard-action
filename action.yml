@@ -1,5 +1,5 @@
 name: "LocaleGuard i18n Check"
-description: "Checks translation files (JSON, ARB, PO, Android XML, iOS .strings, YAML) for missing keys, placeholder mismatches and broken ICU syntax. No network access."
+description: "Find missing keys, placeholder mismatches and broken ICU in i18n files (JSON, ARB, PO, Android, iOS, YAML). No network."
 author: "raiden-171"
 branding:
   icon: "globe"
