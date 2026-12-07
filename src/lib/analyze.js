@@ -26,7 +26,10 @@ function rtlHints(key, e, lang) {
   const out = [];
   const v = e.value;
   if (!/[؀-ۿ]/.test(v)) return out;
-  if (/[?]/.test(v) || /(^|[^\d]),(?!\d)/.test(v) || /;/.test(v)) {
+  // Only text segments that contain Arabic script count, so ICU syntax such as
+  // "{count, plural, one {...}}" and placeholders like "{name}" are ignored.
+  const asciiPunct = v.split(/[{}]/).some((seg) => /[؀-ۿ]/.test(seg) && (/[?]/.test(seg) || /(^|[^\d]),(?!\d)/.test(seg) || /;/.test(seg)));
+  if (asciiPunct) {
     out.push(issue("rtl-hint", "info", key, e.line, [key, "ASCII ? , ; used inside right-to-left text; consider the Arabic-script forms"], "RTL hint for \"" + key + "\": ASCII ? , ; used inside right-to-left text; consider the Arabic-script forms"));
   } else if (/^[.!:()]/.test(v) || /[؀-ۿ][A-Za-z0-9]/.test(v) && /[A-Za-z0-9]\s*[.!:]$/.test(v)) {
     out.push(issue("rtl-hint", "info", key, e.line, [key, "punctuation at a text edge may render on the wrong side; check the bidi display"], "RTL hint for \"" + key + "\": punctuation at a text edge may render on the wrong side; check the bidi display"));
